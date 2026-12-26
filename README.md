@@ -19,7 +19,7 @@
 <img width="90" height="80" alt="download (24) (5)" src="https://github.com/user-attachments/assets/2ea6d0e0-605f-4fe3-8610-a2b1349bfb4a" />
 <img width="300" height="80" alt="download (24) (6)" src="https://github.com/user-attachments/assets/c4ffdef2-5777-4969-8ef8-e08d9d10a245" />
 <p align="center">
-𝐚𝐫𝐭 𝐚𝐜𝐜𝐨𝐮𝐧𝐭𝐬
+${\textsf{\color{gray}.𖥔 ݁ ˖αɾƚ αƈƈσυɳƚʂ.𖥔 ݁ ˖}}$
 <p align="center">
 </a>
 <a href= https://www.instagram.com/pineatz_/>
@@ -33,4 +33,11 @@
 </a>
 </p>
 <p align="center">
-${\textsf{\color{lightgreen}Green}}$
+${\textsf{\color{red}⚠nsfw art account⚠}}$
+${\textsf{\color{red}⚠under 18 are not allowed to enter⚠}}$
+<p align="center">
+</a>
+<a href= https://x.com/pineatz12220_/>
+<img src="https://img.shields.io/badge/. ݁₊ ⊹ . ݁˖ . ݁ҳ. ݁₊ ⊹ . ݁˖ . ݁-1C1C1C?style=for-the-badge"
+</a>
+</p>
